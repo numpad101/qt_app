@@ -10,7 +10,7 @@ class MyMainWindow(QMainWindow):
         super().__init__()
         self.ui = Ui_MainWindow()
         self.ui.setupUi(self)
-        self.setWindowTitle("Расписание ИУАИТ by sergobro")
+        self.setWindowTitle("Расписание ИУАИТ by numpad101 v1.0")
         # Подключить сигнал на клик по элементу
         self.ui.listView.clicked.connect(self.on_item_clicked)
 
